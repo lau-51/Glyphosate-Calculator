@@ -48,6 +48,9 @@
     "@grpc/grpc-js": "^1.13.6",
     "@esbuild-kit/core-utils": {
       "esbuild": "^0.25.0"
+    },
+    "google-gax": {
+      "rimraf": "^6.1.6"
     }
   }
 }
